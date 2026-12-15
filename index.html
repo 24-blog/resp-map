@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>責任の所在を分ける：主体 × 責任の種類 / 行為 × 監督の内外</title>
+<meta name="description" content="陸自3等陸尉の私的訓練後の死亡事案をめぐる議論を、主体・責任の種類・行為・時点・因果に分けて整理した図解。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Noto+Serif+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f0e0c;
+  --panel:#171612;
+  --ink:#ece6d6;
+  --ink2:#a79f8b;
+  --line:#2f2c25;
+  --gold:#c9a24a;
+  --teal:#4fa39b;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Noto Serif JP",serif;line-height:1.9;
+}
+main{max-width:860px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:1.5rem;font-weight:700;line-height:1.5;margin:0 0 .6em}
+h2{font-size:1.15rem;font-weight:500;margin:2.6em 0 .5em;padding-left:.7em;border-left:3px solid var(--gold)}
+p{margin:.6em 0}
+.lead{color:var(--ink2)}
+.fig{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px;margin:14px 0}
+.fig svg{display:block;width:100%;min-width:620px;height:auto}
+.fig svg text{font-family:"Noto Serif JP",serif}
+.t{font-size:14px;fill:var(--ink)}
+.ts{font-size:12px;fill:var(--ink2)}
+.th{font-size:14px;font-weight:500;fill:var(--ink)}
+.c-gray rect,rect.c-gray{fill:#1c1a16;stroke:#5a5547;stroke-width:.8}
+.c-gold rect,rect.c-gold{fill:#2b2411;stroke:var(--gold);stroke-width:.8}
+.c-gold .th,.c-gold .t{fill:#f3dfa6}
+.c-teal rect,rect.c-teal{fill:#11272a;stroke:var(--teal);stroke-width:.8}
+.c-teal .th,.c-teal .t{fill:#c3e8e3}
+.c-teal .ts{fill:#86beb8}
+.notes{margin-top:2.4em;padding-top:1.2em;border-top:1px solid var(--line);font-size:.9rem;color:var(--ink2)}
+.notes ul{padding-left:1.2em;margin:.4em 0}
+.notes li{margin:.4em 0}
+.src{font-family:"DM Mono",monospace;font-size:.78rem;color:var(--ink2);margin-top:1.6em}
+</style>
+</head>
+<body>
+<main>
+<h1>責任の所在を分ける</h1>
+<p class="lead">「非難か擁護か」の一本の軸では、責任の範囲・行為の主体・因果関係が混ざってしまう。そこで、誰に(主体)、どの種類の責任が(刑事・服務・管理・政治)、どの時点の行為について(因果)問われるのかを分けて整理した。</p>
+
+<h2>図1　主体と責任の種類</h2>
+<p>行は関係者、列は責任の種類。マークは「論点がどこで生じるか」を示すもので、責任の有無の判定ではない。</p>
+<div class="fig">
+<svg viewBox="0 0 680 540" role="img" aria-labelledby="t1 d1">
+<title id="t1">主体と責任の種類の対応表</title>
+<desc id="d1">主催者、指導役、参加者、所属部隊、防衛省を行に、刑事責任、服務・懲戒、管理責任、政治責任を列にして、争点の所在を示した図</desc>
+<g class="c-gray"><rect x="40" y="30" width="160" height="52" rx="8"/><text class="th" x="120" y="48" text-anchor="middle" dominant-baseline="central">主体</text><text class="ts" x="120" y="68" text-anchor="middle" dominant-baseline="central">身分・監督</text></g>
+<g class="c-gray"><rect x="206" y="30" width="104" height="52" rx="8"/><text class="th" x="258" y="48" text-anchor="middle" dominant-baseline="central">刑事責任</text><text class="ts" x="258" y="68" text-anchor="middle" dominant-baseline="central">暴行・搬送</text></g>
+<g class="c-gray"><rect x="316" y="30" width="104" height="52" rx="8"/><text class="th" x="368" y="48" text-anchor="middle" dominant-baseline="central">服務・懲戒</text><text class="ts" x="368" y="68" text-anchor="middle" dominant-baseline="central">規律違反</text></g>
+<g class="c-gray"><rect x="426" y="30" width="104" height="52" rx="8"/><text class="th" x="478" y="48" text-anchor="middle" dominant-baseline="central">管理責任</text><text class="ts" x="478" y="68" text-anchor="middle" dominant-baseline="central">把握・事後</text></g>
+<g class="c-gray"><rect x="536" y="30" width="104" height="52" rx="8"/><text class="th" x="588" y="48" text-anchor="middle" dominant-baseline="central">政治責任</text><text class="ts" x="588" y="68" text-anchor="middle" dominant-baseline="central">説明・公表</text></g>
+
+<g class="c-gray"><rect x="40" y="92" width="160" height="60" rx="8"/><text class="th" x="56" y="112" dominant-baseline="central">主催者</text><text class="ts" x="56" y="134" dominant-baseline="central">一般人・監督外</text></g>
+<g class="c-gold"><rect x="206" y="92" width="104" height="60" rx="8"/><text class="th" x="258" y="122" text-anchor="middle" dominant-baseline="central">企画・勧誘</text></g>
+<text class="ts" x="368" y="122" text-anchor="middle" dominant-baseline="central">—</text>
+<text class="ts" x="478" y="122" text-anchor="middle" dominant-baseline="central">—</text>
+<text class="ts" x="588" y="122" text-anchor="middle" dominant-baseline="central">—</text>
+
+<g class="c-teal"><rect x="40" y="158" width="160" height="60" rx="8"/><text class="th" x="56" y="178" dominant-baseline="central">指導役</text><text class="ts" x="56" y="200" dominant-baseline="central">自衛官・施設は内</text></g>
+<g class="c-gold"><rect x="206" y="158" width="104" height="60" rx="8"/><text class="th" x="258" y="188" text-anchor="middle" dominant-baseline="central">暴行・搬送</text></g>
+<g class="c-gold"><rect x="316" y="158" width="104" height="60" rx="8"/><text class="th" x="368" y="188" text-anchor="middle" dominant-baseline="central">規律違反</text></g>
+<text class="ts" x="478" y="188" text-anchor="middle" dominant-baseline="central">—</text>
+<text class="ts" x="588" y="188" text-anchor="middle" dominant-baseline="central">—</text>
+
+<g class="c-gray"><rect x="40" y="224" width="160" height="60" rx="8"/><text class="th" x="56" y="244" dominant-baseline="central">参加者</text><text class="ts" x="56" y="266" dominant-baseline="central">自衛官・監督外</text></g>
+<g class="c-gray"><rect x="206" y="224" width="104" height="60" rx="8" stroke-dasharray="4 3"/><text class="t" x="258" y="254" text-anchor="middle" dominant-baseline="central">関与次第</text></g>
+<g class="c-gray"><rect x="316" y="224" width="104" height="60" rx="8" stroke-dasharray="4 3"/><text class="t" x="368" y="254" text-anchor="middle" dominant-baseline="central">関与次第</text></g>
+<text class="ts" x="478" y="254" text-anchor="middle" dominant-baseline="central">—</text>
+<text class="ts" x="588" y="254" text-anchor="middle" dominant-baseline="central">—</text>
+
+<g class="c-teal"><rect x="40" y="290" width="160" height="60" rx="8"/><text class="th" x="56" y="310" dominant-baseline="central">所属部隊・駐屯地</text><text class="ts" x="56" y="332" dominant-baseline="central">組織・監督内</text></g>
+<text class="ts" x="258" y="320" text-anchor="middle" dominant-baseline="central">—</text>
+<text class="ts" x="368" y="320" text-anchor="middle" dominant-baseline="central">—</text>
+<g class="c-gold"><rect x="426" y="290" width="104" height="60" rx="8"/><text class="th" x="478" y="320" text-anchor="middle" dominant-baseline="central">施設・把握</text></g>
+<text class="ts" x="588" y="320" text-anchor="middle" dominant-baseline="central">—</text>
+
+<g class="c-teal"><rect x="40" y="356" width="160" height="60" rx="8"/><text class="th" x="56" y="376" dominant-baseline="central">防衛省・防衛相</text><text class="ts" x="56" y="398" dominant-baseline="central">組織・監督内</text></g>
+<text class="ts" x="258" y="386" text-anchor="middle" dominant-baseline="central">—</text>
+<text class="ts" x="368" y="386" text-anchor="middle" dominant-baseline="central">—</text>
+<g class="c-gold"><rect x="426" y="356" width="104" height="60" rx="8"/><text class="th" x="478" y="386" text-anchor="middle" dominant-baseline="central">把握・報告</text></g>
+<g class="c-gold"><rect x="536" y="356" width="104" height="60" rx="8"/><text class="th" x="588" y="386" text-anchor="middle" dominant-baseline="central">説明・公表</text></g>
+
+<g class="c-gray"><rect x="40" y="430" width="600" height="56" rx="8"/><text class="th" x="340" y="448" text-anchor="middle" dominant-baseline="central">被害者(陸尉): 責任の対象外</text><text class="ts" x="340" y="469" text-anchor="middle" dominant-baseline="central">私的参加・監督外。同意の射程が刑事側の論点</text></g>
+
+<rect class="c-gold" x="40" y="504" width="16" height="16" rx="4"/><text class="ts" x="62" y="512" dominant-baseline="central">争点の中心</text>
+<rect class="c-gray" x="150" y="504" width="16" height="16" rx="4" stroke-dasharray="3 2"/><text class="ts" x="172" y="512" dominant-baseline="central">関与・事実次第</text>
+<rect class="c-teal" x="290" y="504" width="16" height="16" rx="4"/><text class="ts" x="312" y="512" dominant-baseline="central">防衛省の監督内</text>
+<text class="ts" x="440" y="512" dominant-baseline="central">— 対象外</text>
+</svg>
+</div>
+
+<h2>図2　時点別の行為・監督の内外・因果</h2>
+<p>監督の内外は、人ではなく行為ごとに決まる。訓練・開催・参加・勧誘はすべて「外」で、「内」に当たるのは施設使用と事後対応。管理責任を問える範囲は、この「内」の部分に限られる。</p>
+<div class="fig">
+<svg viewBox="0 0 680 420" role="img" aria-labelledby="t2 d2">
+<title id="t2">時点別の行為、監督の内外、死亡との因果</title>
+<desc id="d2">事前、当日、直後、事後の五つの行為について、防衛省の監督の内外と死亡との因果の型を並べた図</desc>
+<text class="ts" x="78" y="24" text-anchor="middle" dominant-baseline="central">時点</text>
+<text class="ts" x="271" y="24" text-anchor="middle" dominant-baseline="central">行為</text>
+<text class="ts" x="468" y="24" text-anchor="middle" dominant-baseline="central">監督</text>
+<text class="ts" x="580" y="24" text-anchor="middle" dominant-baseline="central">死亡との因果</text>
+
+<g class="c-gray"><rect x="40" y="44" width="76" height="58" rx="8"/><text class="th" x="78" y="73" text-anchor="middle" dominant-baseline="central">事前</text></g>
+<g class="c-gray"><rect x="126" y="44" width="290" height="58" rx="8"/><text class="th" x="142" y="62" dominant-baseline="central">開催・勧誘・参加</text><text class="ts" x="142" y="84" dominant-baseline="central">個人の自由・許可制なし</text></g>
+<g class="c-gray"><rect x="426" y="44" width="84" height="58" rx="8"/><text class="th" x="468" y="73" text-anchor="middle" dominant-baseline="central">外</text></g>
+<g class="c-gold"><rect x="520" y="44" width="120" height="58" rx="8"/><text class="th" x="580" y="73" text-anchor="middle" dominant-baseline="central">起点</text></g>
+
+<g class="c-gray"><rect x="40" y="110" width="76" height="58" rx="8"/><text class="th" x="78" y="139" text-anchor="middle" dominant-baseline="central">事前</text></g>
+<g class="c-gray"><rect x="126" y="110" width="290" height="58" rx="8"/><text class="th" x="142" y="128" dominant-baseline="central">過去事例の把握・黙認</text><text class="ts" x="142" y="150" dominant-baseline="central">事実関係は未確定</text></g>
+<g class="c-teal"><rect x="426" y="110" width="84" height="58" rx="8"/><text class="th" x="468" y="139" text-anchor="middle" dominant-baseline="central">内</text></g>
+<g class="c-gold"><rect x="520" y="110" width="120" height="58" rx="8"/><text class="th" x="580" y="139" text-anchor="middle" dominant-baseline="central">遠因</text></g>
+
+<g class="c-gray"><rect x="40" y="176" width="76" height="58" rx="8"/><text class="th" x="78" y="205" text-anchor="middle" dominant-baseline="central">当日</text></g>
+<g class="c-gray"><rect x="126" y="176" width="290" height="58" rx="8"/><text class="th" x="142" y="194" dominant-baseline="central">暴行を伴う訓練</text><text class="ts" x="142" y="216" dominant-baseline="central">態様により刑事法が及ぶ</text></g>
+<g class="c-gray"><rect x="426" y="176" width="84" height="58" rx="8"/><text class="th" x="468" y="205" text-anchor="middle" dominant-baseline="central">外</text></g>
+<g class="c-gold"><rect x="520" y="176" width="120" height="58" rx="8"/><text class="th" x="580" y="205" text-anchor="middle" dominant-baseline="central">直接</text></g>
+
+<g class="c-gray"><rect x="40" y="242" width="76" height="58" rx="8"/><text class="th" x="78" y="271" text-anchor="middle" dominant-baseline="central">直後</text></g>
+<g class="c-gray"><rect x="126" y="242" width="290" height="58" rx="8"/><text class="th" x="142" y="260" dominant-baseline="central">搬送せず居室で休ませる</text><text class="ts" x="142" y="282" dominant-baseline="central">松本駐屯地内(施設使用)</text></g>
+<g class="c-teal"><rect x="426" y="242" width="84" height="58" rx="8"/><text class="th" x="468" y="271" text-anchor="middle" dominant-baseline="central">内</text></g>
+<g class="c-gold"><rect x="520" y="242" width="120" height="58" rx="8"/><text class="th" x="580" y="271" text-anchor="middle" dominant-baseline="central">救命機会</text></g>
+
+<g class="c-gray"><rect x="40" y="308" width="76" height="58" rx="8"/><text class="th" x="78" y="337" text-anchor="middle" dominant-baseline="central">事後</text></g>
+<g class="c-gray"><rect x="126" y="308" width="290" height="58" rx="8"/><text class="th" x="142" y="326" dominant-baseline="central">第一報の報告・公表</text><text class="ts" x="142" y="348" dominant-baseline="central">死亡の原因ではない</text></g>
+<g class="c-teal"><rect x="426" y="308" width="84" height="58" rx="8"/><text class="th" x="468" y="337" text-anchor="middle" dominant-baseline="central">内</text></g>
+<g class="c-gray"><rect x="520" y="308" width="120" height="58" rx="8" stroke-dasharray="4 3"/><text class="th" x="580" y="337" text-anchor="middle" dominant-baseline="central">なし</text></g>
+
+<rect class="c-gold" x="40" y="388" width="16" height="16" rx="4"/><text class="ts" x="62" y="396" dominant-baseline="central">死亡との因果あり</text>
+<rect class="c-teal" x="210" y="388" width="16" height="16" rx="4"/><text class="ts" x="232" y="396" dominant-baseline="central">防衛省の監督内</text>
+<rect class="c-gray" x="370" y="388" width="16" height="16" rx="4" stroke-dasharray="3 2"/><text class="ts" x="392" y="396" dominant-baseline="central">因果なし(別の責任)</text>
+</svg>
+</div>
+
+<div class="notes">
+<ul>
+<li>図のマークや分類は論点の整理であり、個々の責任の有無や法的評価を示すものではない。</li>
+<li>「過去事例の把握・黙認」は報道で指摘されている論点にとどまり、事実としては確定していない。</li>
+<li>「参加者の職業的バックボーンが自衛官である事実」と「自衛官としての権限・身分を背景に関与していたという評価」は別物である。</li>
+<li>捜査・特別防衛監察の進展により、前提となる事実関係が変わる可能性がある。</li>
+</ul>
+<p class="src">2026-12-15 時点の報道に基づく</p>
+</div>
+</main>
+</body>
+</html>
